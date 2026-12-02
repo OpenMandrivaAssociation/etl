@@ -7,10 +7,10 @@
 Summary:	Template library for synfig
 Name:		etl
 Version:	0.04.17
-Release:	2
+Release:	3
 License:	GPLv2+
 Group:		Development/C++
-Url:		https://www.synfig.org
+Url:		https://www.synfig.org/
 Source0:	http://downloads.sourceforge.net/synfig/%{oname}-%{version}.tar.gz
 Patch0:		etl-0.04.15-cflags.patch
 
